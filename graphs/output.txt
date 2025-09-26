@@ -1,0 +1,19 @@
+Gráfico guardado: graphs/movimiento_angular_30Hz.png
+Velocidad angular promedio: -3.540 rad/s
+Desviación estándar: 1.098 rad/s
+Coeficiente de variación: 31.0%
+-3.155797694446424
+-3.155797694446424
+-3.155797694446424
+Gráfico guardado: graphs/movimiento_lineal_10Hz.png
+Posición - Rango: 0.5018 a 1.1806 m
+Velocidad - Rango: -1.9749 a 2.1733 m/s
+Aceleración - Rango: -13.0534 a 9.7299 m/s²
+Gráfico guardado: graphs/movimiento_lineal_20Hz.png
+Posición - Rango: 0.4778 a 1.1216 m
+Velocidad - Rango: -4.0341 a 4.1493 m/s
+Aceleración - Rango: -45.1891 a 32.8962 m/s²
+Gráfico guardado: graphs/movimiento_lineal_30Hz.png
+Posición - Rango: 0.4898 a 5.1164 m
+Velocidad - Rango: -41.4394 a 45.0645 m/s
+Aceleración - Rango: -735.9959 a 365.4351 m/s²
